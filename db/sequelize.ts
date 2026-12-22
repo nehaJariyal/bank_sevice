@@ -1,20 +1,12 @@
 import { Sequelize } from 'sequelize';
 
-// const database = new Sequelize({
-//     dialect: 'mysql',
-//     host: 'localhost',
-//     username: 'root',
-//     database:'bank_service',
-//     password: 'admin123',
-//     port: 3306
-// });
+ 
 
-
-const dialect='mysql'
-const host= 'localhost'
-const username= 'root'
-const password= 'admin123'
-const port= 3306
+const dialect=' '
+const host= ' '
+const username= ' '
+const password= ' '
+const port=  
 
 
 
